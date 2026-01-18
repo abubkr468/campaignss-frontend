@@ -21,13 +21,11 @@ export interface GoogleAdsMetrics {
 }
 
 export class GoogleAdsService {
-  private config: GoogleAdsConfig
-
-  constructor(config: GoogleAdsConfig) {
-    this.config = config
+  constructor(_config: GoogleAdsConfig) {
+    // TODO: Store config for future use in API implementations
   }
 
-  async fetchCampaignData(dateRange: { start: string; end: string }): Promise<GoogleAdsMetrics[]> {
+  async fetchCampaignData(_dateRange: { start: string; end: string }): Promise<GoogleAdsMetrics[]> {
     // TODO: Implement Google Ads API integration
     // This will use the Google Ads API to fetch campaign data
     throw new Error('Not implemented')

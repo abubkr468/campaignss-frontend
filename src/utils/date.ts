@@ -4,7 +4,7 @@
 
 export function alignTimezones(
   dates: string[],
-  targetTimezone: string = 'UTC'
+  _targetTimezone: string = 'UTC'
 ): string[] {
   // TODO: Implement timezone alignment
   return dates

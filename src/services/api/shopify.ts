@@ -17,13 +17,11 @@ export interface ShopifyMetrics {
 }
 
 export class ShopifyService {
-  private config: ShopifyConfig
-
-  constructor(config: ShopifyConfig) {
-    this.config = config
+  constructor(_config: ShopifyConfig) {
+    // TODO: Store config for future use in API implementations
   }
 
-  async fetchOrderData(dateRange: { start: string; end: string }): Promise<ShopifyMetrics[]> {
+  async fetchOrderData(_dateRange: { start: string; end: string }): Promise<ShopifyMetrics[]> {
     // TODO: Implement Shopify API integration
     // This will use the Shopify Admin API to fetch order data
     throw new Error('Not implemented')

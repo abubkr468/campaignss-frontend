@@ -20,13 +20,11 @@ export interface MetaAdsMetrics {
 }
 
 export class MetaAdsService {
-  private config: MetaAdsConfig
-
-  constructor(config: MetaAdsConfig) {
-    this.config = config
+  constructor(_config: MetaAdsConfig) {
+    // TODO: Store config for future use in API implementations
   }
 
-  async fetchCampaignData(dateRange: { start: string; end: string }): Promise<MetaAdsMetrics[]> {
+  async fetchCampaignData(_dateRange: { start: string; end: string }): Promise<MetaAdsMetrics[]> {
     // TODO: Implement Meta Ads API integration
     // This will use the Meta Marketing API to fetch campaign data
     throw new Error('Not implemented')

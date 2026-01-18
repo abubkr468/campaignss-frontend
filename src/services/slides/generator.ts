@@ -22,10 +22,8 @@ export interface ReportData {
 }
 
 export class SlidesGenerator {
-  private config: SlidesConfig
-
-  constructor(config: SlidesConfig) {
-    this.config = config
+  constructor(_config: SlidesConfig) {
+    // TODO: Store config for future use in slide generation
   }
 
   async duplicateTemplate(): Promise<string> {
@@ -33,14 +31,14 @@ export class SlidesGenerator {
     throw new Error('Not implemented')
   }
 
-  async populateSlides(presentationId: string, data: ReportData): Promise<void> {
+  async populateSlides(_presentationId: string, _data: ReportData): Promise<void> {
     // TODO: Replace placeholders with real data
     // TODO: Populate KPI tables and summary metrics
     // TODO: Insert charts
     throw new Error('Not implemented')
   }
 
-  async generateReport(data: ReportData): Promise<string> {
+  async generateReport(_data: ReportData): Promise<string> {
     // TODO: Generate complete report and return shareable URL
     throw new Error('Not implemented')
   }
